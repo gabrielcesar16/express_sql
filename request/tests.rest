@@ -1,0 +1,26 @@
+@baseURL = http://localhost:3000
+### POST 
+POST {{baseURL}}/usuarios
+Content-Type: application/json
+
+{
+    "nome": "Carlos",
+    "idade": 28
+}
+
+### GET
+GET {{baseURL}}/usuarios
+Content-Type: application/json
+
+###PUT
+PUT {{baseURL}}/usuarios/1
+Content-Type: application/json
+
+{
+    "nome": "Carlos Silva",
+    "idade": 29
+}
+
+###DELETE
+DELETE {{baseURL}}/usuarios/1
+Content-Type: application/json
